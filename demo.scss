@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+}
+
+/* HEADER */
+header {
+    background: url("https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Tirumala_090615.jpg/1280px-Tirumala_090615.jpg") center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+header h1 {
+    font-size: 60px;
+    text-shadow: 2px 2px 5px black;
+}
+header p {
+    font-size: 24px;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* NAVIGATION BAR */
+nav {
+    background: #ba251c;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+nav a:hover {
+    background: #7a1a14;
+}
+
+/* MAIN CONTENT */
+.section {
+    padding: 50px;
+    background: white;
+    margin: 20px auto;
+    width: 85%;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.section h2 {
+    text-align: center;
+    color: #ba251c;
+    font-size: 32px;
+}
+.center-text {
+    font-size: 18px;
+    text-align: center;
+}
+
+/* IMAGE GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+.grid img {
+    width: 100%;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+.grid img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* FOOTER */
+footer {
+    background: #ba251c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
